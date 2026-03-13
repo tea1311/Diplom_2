@@ -1,15 +1,12 @@
 package models;
 
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
 import java.util.List;
 
+@Data
+@AllArgsConstructor
 public class OrderCreate {
     private List<String> ingredients;
-
-    public OrderCreate(List<String> ingredients) {
-        this.ingredients = ingredients;
-    }
-
-    public List<String> getIngredients() {
-        return ingredients;
-    }
 }
